@@ -50,6 +50,10 @@ button {
     box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
 }
 
+button:hover {
+    background:rgb(128, 238, 165);
+}
+
 .gift {
     position: absolute;
     width: 10%;
