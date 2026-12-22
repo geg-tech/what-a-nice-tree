@@ -6,12 +6,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>splat's tree!</title>
     <link rel="stylesheet" href="main.css">
+    <link rel="icon" href="gift1.png">
 </head>
 
 <body>
     <header>
         <h1>slide me messages yo</h1>
-        <p id="count"> 0 messages! </p>
+        <p id="count"> 0 messages! (for now) </p>
     </header>
 
     <div id="tree">
@@ -22,22 +23,28 @@
     <button id="cancelButton" class="outline" hidden> cancel :[ </button>
 
     
-    <p id="hint" hidden>tap the tree where you want your gift!</p>
+    <p id="hint" hidden> tap on the tree to place your gift!</p>
 
     <dialog id="writeBox">
         <form id="form">
             <h2> send me a message </h2>
-
+            
             <p> pick ya gift: </p>
             <div id="picker">
-                <label> <input type="radio" name="gift" value="gift1" checked> 
+                <label> <input type="radio" name="gift" value="gift1.png" checked> 
                 <img src="gift1.png" alt="gift option 1"> </label>
 
-                <label> <input type="radio" name="gift" value="gift2"> 
+                <label> <input type="radio" name="gift" value="gift2.png"> 
                 <img src="gift2.png" alt="gift option 2"> </label>
 
-                <label> <input type="radio" name="gift" value="gift3"> 
+                <label> <input type="radio" name="gift" value="gift3.png"> 
                 <img src="gift3.png" alt="gift option 3"> </label>
+
+                <label> <input type="radio" name="gift" value="gift4.png"> 
+                <img src="gift4.png" alt="gift option 4"> </label>
+
+                <label> <input type="radio" name="gift" value="gift5.png"> 
+                <img src="gift5.png" alt="gift option 5"> </label>
             </div>
 
             <label for="nameInput"> your name: </label>
@@ -48,12 +55,12 @@
             <label for="messageInput"> your message: </label>
             <textarea id="messageInput" maxlength="200" rows="4" required></textarea>
 
-            <button type="submit"> ship it </button>
+            <button type="submit" id="formSubmit"> les go </button>
             <button type="button" id="formCancel" class="outline"> cancel :[ </button>
         </form>
     </dialog>
 
-    <dialog id="redBox">
+    <dialog id="readBox">
         <img id="readGift" alt="" width="80">
         <p id="readMessage"></p>
         <p id="readName" class="note"></p>
@@ -63,6 +70,11 @@
     <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
     <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
     <script src="script.js"></script>
+
+    <footer>
+        <p> made w/ &lt;3 by <a href="https://github.com/geg-tech" target="_blank"> egg_splats</a> </p>
+        <p> <a href="https://advent.hackclub.com/" target="_blank"> hack club advent 2026</a> </p>
+    </footer>
 
 </body>
 
