@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=DotGothic16&family=Geist+Pixel&display=swap');
+
+body{
+    font-family:'Geist Pixel', sans-serif;
+    text-align: center;
+    background: #e5fbfd;
+    color: rgb(8, 14, 10);
+    text-align: center;
+    font-size: min(18px);
+    padding: 16px;
+    min-height: 100vh;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+header {
+    border-bottom: 2px dashed black;
+}
+
+#tree {
+    position: relative;
+    width: fit-content;
+    margin: 32px auto;
+}
+ 
+#treeImage {
+    display: block;
+    width: 300px;
+    max-width: 80vw;
+    height: auto;
+}
+
+#tree.placing {
+    outline: 3px dashed gold;
+}
+
+.outline {
+    background: transparent;
+    color: inherit;
+}
+
+button {
+    background:rgb(98, 211, 135);
+    font-family:'Geist Pixel', sans-serif;
+    font-size: 1.0rem;
+    border: rgb(49, 75, 58) solid 2px;
+    padding: 20px 30px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+}
+
+.gift {
+    position: absolute;
+    width: 10%;
+    transform: translate(-50%, -50%);
+}
+ 
+.gift:hover {
+    transform: translate(-50%, -50%) scale(1.2);
+}
+ 
+#tree.placing .gift {
+    pointer-events: none;
+}
